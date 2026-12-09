@@ -24,5 +24,14 @@ This file is the chronological record of learning sessions across the Software E
 - **Weak areas identified:** Not assessed yet.
 - **Next step:** Module 01 — what programming is, algorithms, pseudocode and flowcharts.
 
+## 2026-12-10 — Module 01 Practice 01 evaluated
+- Exercise: Simple Interest Calculator algorithm and pseudocode.
+- Learner correctly identified inputs (P, R, T), formula (P × R × T / 100), result assignment, output and termination.
+- Feedback: Logic is correct. Recommended clearer pseudocode notation: declare variables separately, then assign SI; use comma-separated inputs or individual INPUT statements.
+- Practice score: 9/10.
+- Confidence reported: Confident.
+- **Module mastery:** Not yet demonstrated; this is one practice exercise, not the full module assessment.
+- **Next step:** Knowledge check covering programming, algorithms, pseudocode and flowcharts.
+
 ## Session entry template
 For future entries, use the format in SESSION_TEMPLATE.md. Record only work actually completed; distinguish attempted work from demonstrated mastery.
