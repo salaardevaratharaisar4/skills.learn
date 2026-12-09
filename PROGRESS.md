@@ -3,6 +3,7 @@
 **Last updated:** 2026-12-10  
 **Overall status:** In progress  
 **Current phase:** Phase 01 — Programming Foundations  
+**Current module:** Module 02 — Introduction to Programming Languages (next)  
 **Starting level:** Beginner
 
 ## Learner preferences
@@ -15,7 +16,7 @@
 
 | Phase | Name | Status | Assessment | Notes |
 |---|---|---|---|---|
-| 01 | Programming Foundations | In progress | Module 01 practice underway | C, Python, Java; Bash exposure |
+| 01 | Programming Foundations | In progress | Module 01 completed; Module 02 next | C, Python, Java; Bash exposure |
 | 02 | Advanced Programming and OOP | Not started | — | Java, C, Python |
 | 03 | Data Structures and Algorithms | Not started | — | DSA and problem solving |
 | 04 | Linux, Git and GitHub | Not started | — | Developer tools |
@@ -36,15 +37,21 @@
 - **Completed:** Required concepts, practical work and assessment criteria met.
 
 ## Current learning record
-- Module 01 Practice 01: Simple Interest Calculator.
-- Algorithm: Correct sequence of inputs, calculation, assignment, output and termination.
-- Pseudocode: Correct overall logic; minor notation refinement recommended (separate input declarations and use SET/assignment rather than DECLARE with an initial value).
-- Practice evaluation: 9/10 for this exercise.
-- Confidence reported: Confident.
-- Module 01 and Phase 01 are not yet complete; further lessons and assessments remain.
+
+### Phase 01 — Module 01: Introduction to Programming
+- **Status:** Completed.
+- **Topics:** Algorithms, pseudocode, IPO (Input–Process–Output), flowchart symbols, sequential flowcharts and decision-making flowcharts.
+- **Practice 01 — Simple Interest:** Correct algorithm and pseudocode logic. Inputs P, R, T; formula SI = (P × R × T) / 100; output SI. Earlier exercise evaluation: 9/10; notation improvements were explained.
+- **Practice 02 — Rectangle Area:** Correct algorithm and pseudocode. Inputs length and breadth; area = length × breadth. Correctly identified IPO: input = length and breadth, process = multiplication, output = area.
+- **Practice 03 — Flowchart Symbols:** Correctly identified oval (start/end), parallelogram (input/output), rectangle (process), and diamond (decision).
+- **Practice 04 — Simple Interest Flowchart:** Correct sequence and symbols for start, input, calculation, output and stop.
+- **Practice 05 — Positive/Negative Decision Flowchart:** Correctly selected symbols and arranged the decision branches. One logic correction: use number > 0 for positive; number = 0 needs its own outcome; number < 0 is negative.
+- **Confidence:** Learner selected C — confident enough to solve problems independently.
+- **Assessment outcome:** Module exercises passed; one boundary-condition misconception corrected during feedback. Detailed questions and learner responses are in assessments/phase-01/module-01.md.
+- **Phase status:** Still in progress; completing Module 01 does not complete the entire phase.
 
 ## Next actions
-1. Continue Module 01 with a short knowledge check on programming, algorithms, pseudocode and flowcharts.
-2. Practice tracing an algorithm with sample inputs.
-3. Continue to environment setup and first programs in C, Python and Java.
-4. Record subsequent work using SESSION_TEMPLATE.md.
+1. Begin Phase 01 — Module 02: Introduction to Programming Languages.
+2. Cover high-level vs low-level languages, compilers vs interpreters and how programs execute.
+3. Introduce Python and write the first program.
+4. Continue recording each module's actual questions, learner answers, feedback, assessment outcome and next steps in a dedicated assessment record.
