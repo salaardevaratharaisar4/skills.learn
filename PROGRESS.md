@@ -1,6 +1,6 @@
 # Learning Progress Dashboard
 
-**Last updated:** 2026-12-09  
+**Last updated:** 2026-12-10  
 **Overall status:** In progress  
 **Current phase:** Phase 01 — Programming Foundations  
 **Starting level:** Beginner
@@ -15,7 +15,7 @@
 
 | Phase | Name | Status | Assessment | Notes |
 |---|---|---|---|---|
-| 01 | Programming Foundations | In progress | Not started | C, Python, Java; Bash exposure |
+| 01 | Programming Foundations | In progress | Module 01 practice underway | C, Python, Java; Bash exposure |
 | 02 | Advanced Programming and OOP | Not started | — | Java, C, Python |
 | 03 | Data Structures and Algorithms | Not started | — | DSA and problem solving |
 | 04 | Linux, Git and GitHub | Not started | — | Developer tools |
@@ -36,10 +36,15 @@
 - **Completed:** Required concepts, practical work and assessment criteria met.
 
 ## Current learning record
-Phase 01 has been opened in its dedicated learning conversation. No lesson has yet been completed and no test score or project evidence has been recorded.
+- Module 01 Practice 01: Simple Interest Calculator.
+- Algorithm: Correct sequence of inputs, calculation, assignment, output and termination.
+- Pseudocode: Correct overall logic; minor notation refinement recommended (separate input declarations and use SET/assignment rather than DECLARE with an initial value).
+- Practice evaluation: 9/10 for this exercise.
+- Confidence reported: Confident.
+- Module 01 and Phase 01 are not yet complete; further lessons and assessments remain.
 
 ## Next actions
-1. Begin Module 01: programming, algorithms and pseudocode.
-2. Confirm the local coding environment and run first examples in C, Python and Java.
-3. Work through each module with theory, exercises, mini-projects and tests.
-4. Record demonstrated progress using SESSION_TEMPLATE.md.
+1. Continue Module 01 with a short knowledge check on programming, algorithms, pseudocode and flowcharts.
+2. Practice tracing an algorithm with sample inputs.
+3. Continue to environment setup and first programs in C, Python and Java.
+4. Record subsequent work using SESSION_TEMPLATE.md.
