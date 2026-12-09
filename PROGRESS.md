@@ -1,7 +1,7 @@
 # Learning Progress Dashboard
 
 **Last updated:** 2026-12-09  
-**Overall status:** Not started  
+**Overall status:** In progress  
 **Current phase:** Phase 01 — Programming Foundations  
 **Starting level:** Beginner
 
@@ -15,7 +15,7 @@
 
 | Phase | Name | Status | Assessment | Notes |
 |---|---|---|---|---|
-| 01 | Programming Foundations | Not started | — | C, Python, Java |
+| 01 | Programming Foundations | In progress | Not started | C, Python, Java; Bash exposure |
 | 02 | Advanced Programming and OOP | Not started | — | Java, C, Python |
 | 03 | Data Structures and Algorithms | Not started | — | DSA and problem solving |
 | 04 | Linux, Git and GitHub | Not started | — | Developer tools |
@@ -36,10 +36,10 @@
 - **Completed:** Required concepts, practical work and assessment criteria met.
 
 ## Current learning record
-No lessons completed yet. No test scores, project submissions or weak areas have been recorded yet.
+Phase 01 has been opened in its dedicated learning conversation. No lesson has yet been completed and no test score or project evidence has been recorded.
 
 ## Next actions
-1. Start Phase 01 in its dedicated ChatGPT project conversation.
-2. Complete the first programming fundamentals lessons.
-3. Record each learning session using SESSION_TEMPLATE.md.
-4. Update this dashboard with evidence-based progress.
+1. Begin Module 01: programming, algorithms and pseudocode.
+2. Confirm the local coding environment and run first examples in C, Python and Java.
+3. Work through each module with theory, exercises, mini-projects and tests.
+4. Record demonstrated progress using SESSION_TEMPLATE.md.
